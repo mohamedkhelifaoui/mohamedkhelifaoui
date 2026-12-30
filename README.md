@@ -1,16 +1,34 @@
-# Mohamed Khelifaoui
+# Hi, I'm Mohamed Khelifaoui
 
-Full-stack developer with experience in web development, DevOps, and systems administration.
+**Full-Stack Software Engineer | Backend Development | DevOps & Systems**
 
-## Professional GitLab activity
+I'm a computer science engineer based in Algeria, with experience building and maintaining web applications and backend services. I enjoy turning complex problems into reliable, practical software and working across development, deployment and infrastructure.
 
-From my work on a self-managed GitLab instance:
+## Professional experience
 
-- **2,729 GitLab activity events** over **192 active days**
-- Reported period: **December 21, 2025 – December 17, 2026**
+- **Full-Stack Development:** building web applications, REST APIs, database-backed services and business features.
+- **Backend Engineering:** working on service architecture, integrations, performance and maintainability.
+- **DevOps & Systems:** supporting deployments, development environments, Linux systems, CI/CD workflows and troubleshooting.
+- **Networking:** developing knowledge of enterprise networking, routing and switching.
 
-![Professional GitLab activity calendar](./activity.svg)
+## Selected projects
 
-These aggregate figures include multiple GitLab event types, such as pushes, merge requests, issues, and comments.
+| Project | Focus |
+| --- | --- |
+| **AnaSchool** | Backend development for an educational platform. |
+| **ChefDari** | Backend services for a food and recipe platform. |
+| **Islamiyet** | Backend development for a digital content platform. |
+| **Marketplace platforms** | Product listings, store management, orders and web features. |
+| **Short-form video platforms** | Backend services supporting media and content features. |
 
-**Transparency note:** Historical activity has also been reconstructed as synthetic records in a private GitHub archive. These records are not original GitHub commits or original company source-code history; the native contribution calendar may include this archive. No proprietary code or project-level information is published.
+## Technologies and interests
+
+**Backend:** PHP / Laravel, REST APIs, microservices, MongoDB
+
+**Frontend:** JavaScript, React, Next.js
+
+**DevOps and infrastructure:** Git, GitLab, Linux, CI/CD, deployment workflows
+
+I am interested in backend architecture, cloud and infrastructure engineering, network automation, and building scalable products. I am open to collaboration and international software engineering opportunities.
+
+*My contribution calendar also includes reconstructed historical GitLab activity records; these are not original GitHub commits.*
