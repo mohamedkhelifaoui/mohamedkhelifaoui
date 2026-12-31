@@ -1,34 +1,46 @@
 # Hi, I'm Mohamed Khelifaoui
 
-**Full-Stack Software Engineer | Backend Development | DevOps & Systems**
+**Full-Stack Software Engineer | Backend Engineering | DevOps | Systems & Networking**
 
-I'm a computer science engineer based in Algeria, with experience building and maintaining web applications and backend services. I enjoy turning complex problems into reliable, practical software and working across development, deployment and infrastructure.
+I'm a computer science engineer based in Algeria, with professional experience in full-stack development, backend services, web applications, and DevOps. I enjoy building reliable products, designing scalable services, and understanding how applications, infrastructure, and networks work together.
 
-## Professional experience
+## Technical expertise
 
-- **Full-Stack Development:** building web applications, REST APIs, database-backed services and business features.
-- **Backend Engineering:** working on service architecture, integrations, performance and maintainability.
-- **DevOps & Systems:** supporting deployments, development environments, Linux systems, CI/CD workflows and troubleshooting.
-- **Networking:** developing knowledge of enterprise networking, routing and switching.
-
-## Selected projects
-
-| Project | Focus |
+| Area | Technologies and tools |
 | --- | --- |
-| **AnaSchool** | Backend development for an educational platform. |
-| **ChefDari** | Backend services for a food and recipe platform. |
-| **Islamiyet** | Backend development for a digital content platform. |
-| **Marketplace platforms** | Product listings, store management, orders and web features. |
-| **Short-form video platforms** | Backend services supporting media and content features. |
+| **Languages** | TypeScript, JavaScript, Python, SQL |
+| **Backend** | Node.js, NestJS, Express.js, REST APIs, microservices, Swagger, OpenAPI |
+| **Frontend** | React, Next.js, Vue.js, Nuxt, Vuetify, Tailwind CSS |
+| **Mobile & cross-platform** | Capacitor.js; exploring Flutter |
+| **Databases & ORM** | PostgreSQL, MongoDB, MySQL, Prisma, TypeORM |
+| **Caching & messaging** | Redis, RabbitMQ, BullMQ, asynchronous background processing |
+| **Storage** | MinIO, S3-compatible object storage |
+| **Real-time & media** | LiveKit, WebRTC, FFmpeg, HLS; exploring Shaka Packager and adaptive streaming |
+| **Containers & orchestration** | Docker, Docker Compose, Kubernetes foundations, Harbor |
+| **Infrastructure & deployment** | Nginx, ngrok, Linux, Windows, SSH, virtual machines, NetBird |
+| **Version control & CI/CD** | Git, GitHub, GitLab, CI/CD pipelines, deployment workflows |
+| **Testing & automation** | Integration testing, API testing, Playwright, database migrations, automation scripts |
+| **AI & data processing interests** | Python, machine learning, Whisper, OCR, ASR, model evaluation and AI-assisted development |
 
-## Technologies and interests
+## Networking & systems
 
-**Backend:** PHP / Laravel, REST APIs, microservices, MongoDB
+Alongside software engineering, I'm developing my knowledge of enterprise networking through CCNP-level studies and practical networking labs.
 
-**Frontend:** JavaScript, React, Next.js
+- **Network fundamentals:** TCP/IP, IPv4, IPv6, subnetting, VLSM
+- **Switching:** VLANs, trunking, STP/RSTP, EtherChannel, inter-VLAN routing
+- **Routing:** static routing, OSPF, EIGRP and BGP fundamentals
+- **Network services:** DHCP, DNS, NAT/PAT, ACLs
+- **Security and infrastructure:** VPNs, firewalls, network segmentation, connectivity troubleshooting
+- **Network labs and automation:** Cisco Packet Tracer, GNS3, Mininet, Open vSwitch, Python
 
-**DevOps and infrastructure:** Git, GitLab, Linux, CI/CD, deployment workflows
+## Professional focus
 
-I am interested in backend architecture, cloud and infrastructure engineering, network automation, and building scalable products. I am open to collaboration and international software engineering opportunities.
+- Designing and developing reliable APIs, microservices and full-stack applications
+- Building and integrating real-time, media, payment and data-processing features
+- Supporting deployment automation, containerized environments and infrastructure troubleshooting
+- Improving software architecture, performance, maintainability and system reliability
+- Exploring cloud-native engineering, network automation and distributed systems
+
+I'm open to collaboration and international software engineering, DevOps and infrastructure opportunities.
 
 *My contribution calendar also includes reconstructed historical GitLab activity records; these are not original GitHub commits.*
